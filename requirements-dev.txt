@@ -16,13 +16,11 @@ click==8.5.1
     # via
     #   -c requirements.txt
     #   flask
-colorama==0.4.6
-    # via pytest
-cs50==9.4.0
+cs50==9.5.0
     # via
     #   -c requirements.txt
     #   -r requirements.in
-flask==3.1.2
+flask==3.1.3
     # via
     #   -c requirements.txt
     #   -r requirements.in
@@ -62,7 +60,7 @@ pluggy==1.7.0
     # via pytest
 pygments==2.21.0
     # via pytest
-pytest==9.1.1
+pytest==9.2.0
     # via -r requirements-dev.in
 sqlalchemy==2.1.9
     # via
